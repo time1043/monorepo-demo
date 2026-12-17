@@ -12,13 +12,14 @@
     "api:dev": "pnpm --filter @monorepo-demo/api start:dev",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
-    "lint": "oxlint",
+    "lint": "oxlint --type-aware",
     "web:build": "pnpm --filter @monorepo-demo/web build",
     "web:dev": "pnpm --filter @monorepo-demo/web dev"
   },
   "devDependencies": {
     "oxfmt": "^0.75.0",
-    "oxlint": "^1.98.0"
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.0.2009"
   },
   "devEngines": {
     "packageManager": {
