@@ -8,6 +8,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
+    "api:build": "pnpm --filter @monorepo-demo/api build",
+    "api:dev": "pnpm --filter @monorepo-demo/api start:dev",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
