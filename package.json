@@ -2,16 +2,21 @@
   "name": "monorepo-demo",
   "version": "0.0.0",
   "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
   "scripts": {
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
-    "web:dev": "pnpm --filter @monorepo-demo/web dev",
-    "web:build": "pnpm --filter @monorepo-demo/web build"
+    "web:build": "pnpm --filter @monorepo-demo/web build",
+    "web:dev": "pnpm --filter @monorepo-demo/web dev"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "devDependencies": {
+    "oxfmt": "^0.75.0",
+    "oxlint": "^1.98.0"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -19,10 +24,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module",
-  "devDependencies": {
-    "oxfmt": "^0.75.0",
-    "oxlint": "^1.98.0"
-  }
+  "packageManager": "pnpm@12.29.0"
 }
