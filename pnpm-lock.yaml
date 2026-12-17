@@ -181,6 +181,30 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+catalogs:
+  default:
+    '@types/react':
+      specifier: ^19.3.4
+      version: 19.3.4
+    '@types/react-dom':
+      specifier: ^19.3.0
+      version: 19.3.0
+    daisyui:
+      specifier: ^5.7.50
+      version: 5.8.3
+    react:
+      specifier: ^19.3.1
+      version: 19.3.1
+    react-dom:
+      specifier: ^19.3.1
+      version: 19.3.1
+    tailwindcss:
+      specifier: ^4.3.3
+      version: 4.3.5
+    typescript:
+      specifier: ~7.0.2
+      version: 7.0.2
+
 importers:
 
   .:
@@ -201,13 +225,13 @@ importers:
         specifier: ^4.3.3
         version: 4.3.5(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0))
       react:
-        specifier: ^19.3.1
+        specifier: 'catalog:'
         version: 19.3.1
       react-dom:
-        specifier: ^19.3.1
+        specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
       tailwindcss:
-        specifier: ^4.3.3
+        specifier: 'catalog:'
         version: 4.3.5
     devDependencies:
       '@babel/core':
@@ -223,10 +247,10 @@ importers:
         specifier: ^24.19.2
         version: 24.19.5
       '@types/react':
-        specifier: ^19.3.0
+        specifier: 'catalog:'
         version: 19.3.4
       '@types/react-dom':
-        specifier: ^19.3.0
+        specifier: 'catalog:'
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: ^6.1.2
@@ -235,10 +259,10 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0
       daisyui:
-        specifier: ^5.7.50
+        specifier: 'catalog:'
         version: 5.8.3
       typescript:
-        specifier: ~7.0.2
+        specifier: 'catalog:'
         version: 7.0.2
       vite:
         specifier: ^8.3.5
@@ -247,26 +271,26 @@ importers:
   packages/ui:
     dependencies:
       daisyui:
-        specifier: ^5.7.50
+        specifier: 'catalog:'
         version: 5.8.3
       react:
-        specifier: ^19.3.1
+        specifier: 'catalog:'
         version: 19.3.1
       react-dom:
-        specifier: ^19.3.1
+        specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
       tailwindcss:
-        specifier: ^4.3.3
+        specifier: 'catalog:'
         version: 4.3.5
     devDependencies:
       '@types/react':
-        specifier: ^19.3.4
+        specifier: 'catalog:'
         version: 19.3.4
       '@types/react-dom':
-        specifier: ^19.3.0
+        specifier: 'catalog:'
         version: 19.3.0(@types/react@19.3.4)
       typescript:
-        specifier: ~7.0.2
+        specifier: 'catalog:'
         version: 7.0.2
 
 packages:
