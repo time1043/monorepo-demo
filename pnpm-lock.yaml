@@ -183,7 +183,14 @@ settings:
 
 importers:
 
-  .: {}
+  .:
+    devDependencies:
+      oxfmt:
+        specifier: ^0.75.0
+        version: 0.75.0
+      oxlint:
+        specifier: ^1.98.0
+        version: 1.98.0
 
   apps/web:
     dependencies:
@@ -227,12 +234,6 @@ importers:
       daisyui:
         specifier: ^5.7.50
         version: 5.8.3
-      oxfmt:
-        specifier: ^0.75.0
-        version: 0.75.0
-      oxlint:
-        specifier: ^1.89.0
-        version: 1.98.0
       typescript:
         specifier: ~7.0.2
         version: 7.0.2
