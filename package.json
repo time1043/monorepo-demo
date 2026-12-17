@@ -7,9 +7,11 @@
   "author": "",
   "type": "module",
   "scripts": {
+    "check": "pnpm fmt:check && pnpm lint && pnpm typecheck",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
+    "typecheck": "pnpm -r typecheck",
     "web:build": "pnpm --filter @monorepo-demo/web build",
     "web:dev": "pnpm --filter @monorepo-demo/web dev"
   },
